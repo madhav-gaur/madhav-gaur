@@ -1,16 +1,56 @@
-## Hi there 👋
+# Hi there, I'm Madhav
 
-<!--
-**madhav-gaur/madhav-gaur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Full Stack Developer (MERN)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+
+* 🔭 Currently working on **full stack projects**
+* 🧩 Interested in **system design & scalable apps**
+* ⚡ Love turning ideas into real products
+
+---
+
+## 🚀 Tech Stack
+
+**Frontend**
+
+* React.js
+* Redux Toolkit
+* HTML, CSS, JavaScript
+
+**Backend**
+
+* Node.js
+* Express.js
+* MongoDB
+
+---
+
+## 🌱 Currently Learning
+
+* 📱 Flutter (for cross-platform apps)
+* ☕ Java
+* 🧠 Data Structures & Algorithms
+
+---
+
+## 📌 Featured Work
+
+* 🛒 Blinkit Clone – Full stack grocery delivery app
+* 🔎 Smart Search System (custom built logic)
+* Project Management System (Planexa)
+
+---
+
+## 📫 Connect With Me
+
+* GitHub: https://github.com/madhav-gaur
+* Gmail: madhavgaur799@gmail.com
+
+---
+
+## ⚡ Mindset
+
+> Building with my current skills while constantly learning new ones 🚀
